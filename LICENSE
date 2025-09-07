@@ -1,0 +1,211 @@
+KaalChat Proprietary License
+Version 1.0, September 2025
+
+Copyright (c) 2025 Piyush Mishra
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+1. DEFINITIONS
+
+"License" shall mean the terms and conditions for use, reproduction, and 
+distribution as defined by Sections 1 through 9 of this document.
+
+"Licensor" shall mean the copyright owner or entity authorized by the copyright 
+owner that is granting the License.
+
+"Legal Entity" shall mean the union of the acting entity and all other entities 
+that control, are controlled by, or are under common control with that entity.
+
+"You" (or "Your") shall mean an individual or Legal Entity exercising 
+permissions granted by this License.
+
+"Source" form shall mean the preferred form for making modifications, including 
+but not limited to software source code, documentation source, and configuration 
+files.
+
+"Object" form shall mean any form resulting from mechanical transformation or 
+translation of a Source form, including but not limited to compiled object code, 
+generated documentation, and conversions to other media types.
+
+"Work" shall mean the work of authorship, whether in Source or Object form, made 
+available under this License, as indicated by a copyright notice that is included 
+in or attached to the work.
+
+"Derivative Works" shall mean any work, whether in Source or Object form, that 
+is based upon (or derived from) the Work and for which the editorial revisions, 
+annotations, elaborations, or other modifications represent, as a whole, an 
+original work of authorship.
+
+"Commercial Use" shall mean any use primarily intended for or directed toward 
+commercial advantage or monetary compensation.
+
+2. COPYRIGHT AND OWNERSHIP
+
+The Work and all intellectual property rights therein are and shall remain the 
+sole and exclusive property of the Licensor. No title to or ownership of the 
+Work is transferred to You. The Licensor retains all rights not expressly 
+granted herein.
+
+3. GRANT OF COPYRIGHT LICENSE
+
+Subject to the terms and conditions of this License, Licensor hereby grants to 
+You a worldwide, non-exclusive, non-transferable, revocable license to:
+
+a) Use the Work for personal, educational, or research purposes;
+b) Reproduce and modify the Work for the purposes specified in subsection (a);
+c) Create Derivative Works based upon the Work for the purposes specified in 
+   subsection (a);
+d) Display and perform the Work for the purposes specified in subsection (a).
+
+4. RESTRICTIONS
+
+You may NOT:
+
+a) DISTRIBUTE, SELL, OR COMMERCIALIZE: You may not distribute, sell, lease, 
+   rent, license, sublicense, or otherwise transfer the Work or any Derivative 
+   Works to any third party, whether for commercial purposes or otherwise, 
+   without the prior written consent of the Licensor.
+
+b) COMMERCIAL USE: You may not use the Work or any Derivative Works for 
+   Commercial Use without the prior written consent of the Licensor.
+
+c) REMOVE COPYRIGHT NOTICES: You may not remove or alter any copyright, 
+   trademark, or other proprietary notices contained in the Work.
+
+d) CLAIM OWNERSHIP: You may not claim ownership of the Work or represent 
+   yourself as the author or creator of the Work.
+
+e) REVERSE ENGINEER: You may not reverse engineer, decompile, or disassemble 
+   the Work, except to the extent permitted by applicable law.
+
+5. LICENSOR'S EXCLUSIVE RIGHTS
+
+The Licensor exclusively retains the right to:
+
+a) Distribute and sell the Work and any Derivative Works commercially;
+b) Grant commercial licenses to third parties;
+c) Modify, update, and maintain the official version of the Work;
+d) Control the branding, marketing, and promotion of the Work;
+e) Determine the official distribution channels and platforms;
+f) Enforce this License against violators.
+
+6. CONTRIBUTIONS
+
+If You submit any contributions, modifications, or improvements to the Work 
+("Contributions"), You hereby:
+
+a) Grant to Licensor a perpetual, worldwide, non-exclusive, royalty-free, 
+   irrevocable license to use, reproduce, modify, display, perform, distribute, 
+   and sublicense Your Contributions;
+
+b) Represent that You have the right to make such Contributions;
+
+c) Agree that Your Contributions become part of the Work and are subject to 
+   this License;
+
+d) Waive any moral rights or attribution rights You may have in Your 
+   Contributions.
+
+7. ATTRIBUTION
+
+You must retain, in the Source form of any Derivative Works that You create, 
+all copyright, patent, trademark, and attribution notices from the Source form 
+of the Work.
+
+When displaying or performing the Work or Derivative Works, You must include 
+prominent attribution to the original Work and its copyright owner.
+
+8. DISCLAIMER OF WARRANTY
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, 
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A 
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE LICENSOR BE LIABLE 
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, 
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE 
+USE OR OTHER DEALINGS IN THE WORK.
+
+9. LIMITATION OF LIABILITY
+
+IN NO EVENT WILL LICENSOR BE LIABLE TO YOU OR ANY THIRD PARTY FOR ANY DIRECT, 
+INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, EXEMPLARY, OR PUNITIVE DAMAGES, 
+INCLUDING WITHOUT LIMITATION, LOSS OF PROFITS, LOSS OF DATA, OR BUSINESS 
+INTERRUPTION, HOWEVER CAUSED AND UNDER ANY THEORY OF LIABILITY, WHETHER IN 
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING 
+IN ANY WAY OUT OF THE USE OF THIS WORK, EVEN IF ADVISED OF THE POSSIBILITY OF 
+SUCH DAMAGE.
+
+10. SECURITY AND CRYPTOGRAPHY
+
+Given the security-critical nature of this Work:
+
+a) Any modifications must maintain the exclusive use of Kaalka v5.0.0 encryption;
+b) No external cryptographic libraries may be introduced;
+c) All security protocols and zero-knowledge architecture must be preserved;
+d) Security vulnerabilities must be reported to the Licensor immediately.
+
+11. TERMINATION
+
+This License and the rights granted hereunder will terminate automatically if 
+You fail to comply with any terms herein. Upon termination, You must cease all 
+use of the Work and destroy all copies in Your possession or control.
+
+The Licensor may terminate this License at any time with or without cause by 
+providing written notice to You.
+
+12. GOVERNING LAW
+
+This License shall be governed by and construed in accordance with applicable 
+international laws and conventions, without regard to conflict of laws principles.
+
+13. ENTIRE AGREEMENT
+
+This License constitutes the entire agreement between the parties with respect 
+to the Work licensed here. There are no understandings, agreements, or 
+representations with respect to the Work not specified here.
+
+14. MODIFICATION
+
+This License may only be modified by the Licensor in writing. Any modifications 
+will be effective immediately upon posting or notification.
+
+15. SEVERABILITY
+
+If any provision of this License is held to be unenforceable, such provision 
+shall be reformed only to the extent necessary to make it enforceable, and the 
+remainder of this License shall remain in full force and effect.
+
+END OF TERMS AND CONDITIONS
+
+================================================================================
+
+APPENDIX: How to Apply This License to Your Work
+
+To apply this license to your work, attach the following notice, with the fields 
+enclosed by brackets "[]" replaced with your own identifying information:
+
+   Copyright 2025 Piyush Mishra
+
+   Licensed under the KaalChat Proprietary License, Version 1.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       https://github.com/yourusername/kaalchat/blob/main/LICENSE
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+================================================================================
+
+NOTICE FOR KAALCHAT PROJECT:
+
+This software contains security-critical cryptographic implementations using 
+indigenous Kaalka v5.0.0 encryption. Any use, modification, or distribution 
+must comply with applicable export control laws and regulations.
+
+The Kaalka encryption algorithm is the exclusive cryptographic method used in 
+this software. No external cryptographic libraries are permitted.
+
+For commercial licensing inquiries, contact: piyushmishra.professional@gmail.com

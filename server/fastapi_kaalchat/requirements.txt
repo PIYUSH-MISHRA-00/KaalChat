@@ -1,0 +1,35 @@
+# FastAPI Server Requirements
+# KaalChat v1.0.0 - Python dependencies for FastAPI server
+
+# Core FastAPI
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Kaalka encryption (ONLY allowed crypto library)
+kaalka>=5.0.0
+
+# Database
+asyncpg==0.29.0
+redis==5.0.1
+
+# Authentication & Security - KAALKA ONLY
+# NO JWT dependencies - using Kaalka v5.0.0 for ALL encryption
+python-multipart==0.0.6
+
+# Validation & Serialization
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# HTTP Client
+httpx==0.25.2
+
+# Development & Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-httpx==0.26.0
+
+# Environment & Configuration
+python-dotenv==1.0.0
+
+# Logging & Monitoring
+structlog==23.2.0

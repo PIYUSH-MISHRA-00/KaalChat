@@ -1,0 +1,119 @@
+# KaalChat Docker Compose Configuration
+# Production-ready deployment with Kaalka v5.0.0
+
+version: '3.8'
+
+services:
+  # Flutter Web Application
+  kaalchat-web:
+    build:
+      context: ./app
+      dockerfile: Dockerfile.web
+    container_name: kaalchat-web
+    ports:
+      - "8080:80"
+    environment:
+      - API_BASE_URL=http://localhost:8000
+    volumes:
+      - ./app/web:/usr/share/nginx/html
+    restart: unless-stopped
+    networks:
+      - kaalchat-network
+
+  # FastAPI Server
+  kaalchat-server:
+    build:
+      context: ./server/fastapi_kaalchat
+      dockerfile: Dockerfile
+    container_name: kaalchat-server
+    ports:
+      - "8000:8000"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+      - KAALKA_AUTH_CONTEXT=kaalchat_auth_token
+      - KAALKA_SESSION_CONTEXT=kaalchat_sessions
+      - DB_HOST=postgres
+      - DB_PORT=5432
+      - DB_USER=kaalchat
+      - DB_PASSWORD=secure_password
+      - DB_NAME=kaalchat
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+    depends_on:
+      - postgres
+      - redis
+    restart: unless-stopped
+    networks:
+      - kaalchat-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: kaalchat-postgres
+    environment:
+      - POSTGRES_USER=kaalchat
+      - POSTGRES_PASSWORD=secure_password
+      - POSTGRES_DB=kaalchat
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./server/fastapi_kaalchat/init.sql:/docker-entrypoint-initdb.d/init.sql
+    restart: unless-stopped
+    networks:
+      - kaalchat-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kaalchat"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Redis Cache
+  redis:
+    image: redis:7-alpine
+    container_name: kaalchat-redis
+    command: redis-server --appendonly yes
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+    networks:
+      - kaalchat-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Nginx Reverse Proxy
+  nginx:
+    image: nginx:alpine
+    container_name: kaalchat-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+      - ./nginx/ssl:/etc/nginx/ssl
+    depends_on:
+      - kaalchat-web
+      - kaalchat-server
+    restart: unless-stopped
+    networks:
+      - kaalchat-network
+
+volumes:
+  postgres_data:
+    driver: local
+  redis_data:
+    driver: local
+
+networks:
+  kaalchat-network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.0.0/16

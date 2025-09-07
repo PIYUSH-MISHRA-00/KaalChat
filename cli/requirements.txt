@@ -1,0 +1,14 @@
+# CLI Tools Requirements
+# KaalChat v1.0.0 - Python dependencies for CLI tools
+
+# Kaalka encryption (ONLY allowed crypto library)
+kaalka>=1.0.0
+
+# CLI framework
+click==8.1.7
+
+# HTTP client for server testing
+requests==2.31.0
+
+# Development
+pytest==7.4.3
