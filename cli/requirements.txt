@@ -8,7 +8,7 @@ kaalka>=1.0.0
 click==8.1.7
 
 # HTTP client for server testing
-requests==2.31.0
+requests==2.33.0
 
 # Development
 pytest==7.4.3
