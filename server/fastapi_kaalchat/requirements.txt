@@ -24,7 +24,7 @@ pydantic-settings==2.1.0
 httpx==0.25.2
 
 # Development & Testing
-pytest==7.4.3
+pytest==9.0.3
 pytest-asyncio==0.21.1
 pytest-httpx==0.26.0
 
