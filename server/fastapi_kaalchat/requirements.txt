@@ -14,7 +14,7 @@ redis==5.0.1
 
 # Authentication & Security - KAALKA ONLY
 # NO JWT dependencies - using Kaalka v5.0.0 for ALL encryption
-python-multipart==0.0.6
+python-multipart==0.0.26
 
 # Validation & Serialization
 pydantic==2.5.0
